@@ -1,12 +1,10 @@
 <base>
 [caps]>[lalt]
 [lalt]>[lwin]
-
 <keypad>
-
 <function1>
 [p]>[prnt]
-
+[up]>[vol+]
+[down]>[vol-]
 <function2>
-
 <function3>
