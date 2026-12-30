@@ -1,6 +1,7 @@
 <base>
 [eql]>[esc]
 [esc]>[caps]
+[lfn]>[lctr]
 [caps]>[rwin]
 
 <keypad>
